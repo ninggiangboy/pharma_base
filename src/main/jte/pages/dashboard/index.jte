@@ -11,10 +11,14 @@
                             <h5 class="card-title fw-bold mb-4">
                                 Master Data Management
                             </h5>
-                            <div class="d-grid">
+                            <div class="d-grid gap-2">
                                 <a href="/dashboard/stores"
                                    class="btn btn-outline-secondary w-100 py-3">
                                     Stores Management
+                                </a>
+                                <a href="/dashboard/users"
+                                   class="btn btn-outline-secondary w-100 py-3">
+                                    Users Management
                                 </a>
                             </div>
                         </div>

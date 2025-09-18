@@ -209,7 +209,6 @@
                 order: [[1, "asc"]] // vì cột 0 là checkbox
             });
 
-            // Select all checkbox
             $('#selectAll').on('change', function () {
                 $('.row-checkbox').prop('checked', this.checked);
             });
